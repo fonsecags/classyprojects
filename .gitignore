@@ -1,0 +1,15 @@
+# macOS and Google Drive artefacts
+.DS_Store
+Icon
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# editor
+.vscode/
+.idea/
+
+# never commit secrets
+.env
+.env.*
