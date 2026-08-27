@@ -42,7 +42,7 @@ KEEP = {
     "Classy Projects", "Renault", "Dacia", "Nissan", "Subaru", "Rememore",
     "Memorial Hospitals Group", "Back to the Future", "Ghostbusters",
     "James Bond", "Batman", "Star Trek", "Marvel", "DC", "Octopus Menu",
-    "Gineko Cokan", "Infraslim", "GA4", "Google", "Meta", "Microsoft",
+    "Gineko Cokan", "GA4", "Google", "Meta", "Microsoft",
     "Reddit", "LinkedIn", "TikTok", "YouTube", "Merchant Center",
     "Performance Max", "Demand Gen", "Shopping", "Stripe", "Pfizer",
     "MailOnline", "Lloyds Banking Group", "Online Marketing Solutions Ltd",
@@ -131,8 +131,15 @@ def build(lang, page, pairs):
     for i, k in enumerate(guard):
         out = out.replace(k, "\x00%d\x00" % i)
 
+    # Whole word matching. Without it "Work" turns "Working software" into
+    # "Trabajosing software". A key still cannot protect a longer phrase that
+    # merely starts with it, so long phrases must be in the dictionary too.
     for en, tr in pairs:
-        out = out.replace(en, tr)
+        if en[:1].isalnum() and en[-1:].isalnum():
+            out = re.sub(r"(?<![0-9A-Za-z])%s(?![0-9A-Za-z])" % re.escape(en),
+                         lambda m, t=tr: t, out)
+        else:
+            out = out.replace(en, tr)
 
     for i, k in enumerate(guard):
         out = out.replace("\x00%d\x00" % i, k)

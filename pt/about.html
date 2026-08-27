@@ -313,7 +313,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   <div class="wrap">
     <p class="it">Sobre</p>
     <h1>Uma consultoria pequena com um escopo deliberadamente amplo.</h1>
-    <p class="sub">A trading name of Online Marketing Solutions Ltd, registered in Inglaterra e País de Gales. Com base em Londres, with client work across the UK, Spain, Slovenia, Austria and Turkey.</p>
+    <p class="sub">Nome comercial da Online Marketing Solutions Ltd, registrada na Inglaterra e País de Gales. Com base em Londres, com clientes no Reino Unido, Espanha, Eslovênia e Turquia.</p>
     <div class="kicker" style="--c:var(--cobalt)"><p>A consultoria é pequena de propósito, e todo o resto decorre disso.</p></div>
   </div>
 </header>
@@ -323,7 +323,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>01</b><span>Posição</span><span class="rule"></span></div>
     <h2>Por que quatro disciplinas e não uma.</h2>
     <p class="lead">Uma agência de marketing acha para você um problema de marketing. Uma casa de desenvolvimento acha um problema de software. Cada uma defende aquilo que vende.</p>
-    <p class="lead" style="margin-top:1rem">Crescimento now sits across all of them. Covering four is the only way we know to give an honest diagnosis, including when the answer is that you need less than you thought.</p>
+    <p class="lead" style="margin-top:1rem">O crescimento hoje mora espalhado entre todas elas. Cobrir quatro é a única forma que conhecemos de dar um diagnóstico honesto, inclusive quando a resposta é que você precisa de menos do que imaginava.</p>
   </div>
 </section>
 
@@ -332,7 +332,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>02</b><span>Pessoas</span><span class="rule"></span></div>
     <h2>Quem faz o trabalho.</h2>
     <div class="split">
-      <div><h3>Estratégia and marketing</h3><p>Mídia paga, retail feeds, organic and measurement, for automotive retail, private healthcare and licensed collectibles.</p></div>
+      <div><h3>Estratégia e marketing</h3><p>Mídia paga, feeds de varejo, orgânico e mensuração, para varejo automotivo, saúde privada e colecionáveis licenciados.</p></div>
       <div><h3>Engenharia</h3><p>Nosso engenheiro principal construiu sistemas em produção na Pfizer, na MailOnline e no Lloyds Banking Group, em contratos no próprio nome.</p></div>
       <div><h3>O tamanho é o ponto</h3><p>Quem define o trabalho é quem executa. Não existe banco de reservas para repassar.</p></div>
     </div>
@@ -354,7 +354,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
 <section>
   <div class="wrap narrow">
     <div class="ref"><b>04</b><span>Limites</span><span class="rule"></span></div>
-    <h2>O que fazemos not do.</h2>
+    <h2>O que não fazemos.</h2>
     <p class="lead">Saber onde alguém para é mais útil que mais uma lista do que a pessoa cobre.</p>
     <ul class="plain">
       <li>Identidade de marca do zero. Trabalhamos com a sua, ou dizemos quem contratar.</li>
@@ -398,7 +398,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textConteúdo = dark ? 'Claro' : 'Escuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Escuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -415,9 +415,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textConteúdo=open?'Fechar':'Menu';
+      bg.textContent=open?'Fechar':'Menu';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textConteúdo='Menu'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menu'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

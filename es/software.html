@@ -332,14 +332,14 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>02</b><span>Alcance</span><span class="rule"></span></div>
     <h2>Qué incluye.</h2>
     <p class="lead">Cuatro trabajos distintos. La mayoría de los clientes necesita dos.</p>
-    <div class="group"><span class="gn">01</span><h3>Web y ecommerce</h3><p>La cara del negocio, construida para ser rápida y para poder cambiarse.</p><div class="tags"><span>Webs de marketing</span><span>Proyectos de ecommerce</span><span>Cambios de plataforma</span><span>Front ends headless</span><span>Rendimiento y Core Web Vitals</span><span>Accesibilidad</span></div></div><div class="group"><span class="gn">02</span><h3>Herramientas internas</h3><p>El software aburrido que decide cuánto puede cargar un equipo pequeño.</p><div class="tags"><span>Sistemas de administración</span><span>Oder and stock tools</span><span>Paneles operativos</span><span>Trabajosflow and approval tools</span></div></div><div class="group"><span class="gn">03</span><h3>Integración</h3><p>Hacer que los sistemas que ya paga se comporten como uno solo.</p><div class="tags"><span>Integraciones de API</span><span>Middleware</span><span>Flujos de datos</span><span>Migraciones</span><span>Infraestructura de informes</span></div></div><div class="group"><span class="gn">04</span><h3>Mantenerlo vivo</h3><p>La entrega forma parte del proyecto, no es una línea de factura al final.</p><div class="tags"><span>Monitorización</span><span>Documentación</span><span>Traspaso grabado</span><span>Soporte continuado, solo si lo quiere</span></div></div>
+    <div class="group"><span class="gn">01</span><h3>Web y ecommerce</h3><p>La cara del negocio, construida para ser rápida y para poder cambiarse.</p><div class="tags"><span>Webs de marketing</span><span>Proyectos de ecommerce</span><span>Cambios de plataforma</span><span>Front ends headless</span><span>Rendimiento y Core Web Vitals</span><span>Accesibilidad</span></div></div><div class="group"><span class="gn">02</span><h3>Herramientas internas</h3><p>El software aburrido que decide cuánto puede cargar un equipo pequeño.</p><div class="tags"><span>Sistemas de administración</span><span>Herramientas de pedidos y stock</span><span>Paneles operativos</span><span>Herramientas de flujo y aprobación</span></div></div><div class="group"><span class="gn">03</span><h3>Integración</h3><p>Hacer que los sistemas que ya paga se comporten como uno solo.</p><div class="tags"><span>Integraciones de API</span><span>Middleware</span><span>Flujos de datos</span><span>Migraciones</span><span>Infraestructura de informes</span></div></div><div class="group"><span class="gn">04</span><h3>Mantenerlo vivo</h3><p>La entrega forma parte del proyecto, no es una línea de factura al final.</p><div class="tags"><span>Monitorización</span><span>Documentación</span><span>Traspaso grabado</span><span>Soporte continuado, solo si lo quiere</span></div></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="ref"><b>03</b><span>Enfoque</span><span class="rule"></span></div>
-    <h2>Cómo trabajamos on it.</h2>
+    <h2>Cómo trabajamos en ello.</h2>
     <div class="split"><div><h3>Ingenieros senior en el trabajo</h3><p>Quien escribe el código ha entregado a escala farmacéutica y bancaria.</p></div><div><h3>Mantenible por usted</h3><p>La tecnología aburrida para la que puede contratar, no la interesante que le deja atado a nosotros.</p></div><div><h3>Documentado a la salida</h3><p>Debería poder sustituirnos sin sustituir el software.</p></div></div>
   </div>
 </section>
@@ -408,7 +408,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textContenido = dark ? 'Claro' : 'Oscuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Oscuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -425,9 +425,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textContenido=open?'Cerrar':'Menú';
+      bg.textContent=open?'Cerrar':'Menú';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContenido='Menú'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menú'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

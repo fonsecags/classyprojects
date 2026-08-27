@@ -313,7 +313,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   <div class="wrap">
     <p class="it">Nosotros</p>
     <h1>Una consultora pequeña con un encargo deliberadamente amplio.</h1>
-    <p class="sub">A trading name of Online Marketing Solutions Ltd, registered in Inglaterra y Gales. Con base en Londres, with client work across the UK, Spain, Slovenia, Austria and Turkey.</p>
+    <p class="sub">Nombre comercial de Online Marketing Solutions Ltd, registrada en Inglaterra y Gales. Con base en Londres, con clientes en el Reino Unido, España, Eslovenia y Turquía.</p>
     <div class="kicker" style="--c:var(--cobalt)"><p>La consultora es pequeña a propósito, y todo lo demás se deriva de ahí.</p></div>
   </div>
 </header>
@@ -323,7 +323,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>01</b><span>Posición</span><span class="rule"></span></div>
     <h2>Por qué cuatro disciplinas y no una.</h2>
     <p class="lead">Una agencia de marketing le encuentra un problema de marketing. Una casa de desarrollo le encuentra un problema de software. Cada una defiende lo que vende.</p>
-    <p class="lead" style="margin-top:1rem">Crecimiento now sits across all of them. Covering four is the only way we know to give an honest diagnosis, including when the answer is that you need less than you thought.</p>
+    <p class="lead" style="margin-top:1rem">El crecimiento vive hoy repartido entre todas ellas. Cubrir cuatro es la única forma que conocemos de dar un diagnóstico honesto, incluso cuando la respuesta es que necesita menos de lo que pensaba.</p>
   </div>
 </section>
 
@@ -332,7 +332,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>02</b><span>Personas</span><span class="rule"></span></div>
     <h2>Quién hace el trabajo.</h2>
     <div class="split">
-      <div><h3>Estrategia and marketing</h3><p>Medios pagados, retail feeds, organic and measurement, for automotive retail, private healthcare and licensed collectibles.</p></div>
+      <div><h3>Estrategia y marketing</h3><p>Medios pagados, feeds de retail, orgánico y medición, para automoción, sanidad privada y coleccionables con licencia.</p></div>
       <div><h3>Ingeniería</h3><p>Nuestro ingeniero principal ha construido sistemas en producción en Pfizer, MailOnline y Lloyds Banking Group, con contratos a su propio nombre.</p></div>
       <div><h3>El tamaño es el punto</h3><p>Quien define el trabajo lo ejecuta. No hay banquillo al que pasárselo.</p></div>
     </div>
@@ -354,7 +354,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
 <section>
   <div class="wrap narrow">
     <div class="ref"><b>04</b><span>Límites</span><span class="rule"></span></div>
-    <h2>Qué hacemos not do.</h2>
+    <h2>Lo que no hacemos.</h2>
     <p class="lead">Saber dónde para alguien es más útil que otra lista de lo que cubre.</p>
     <ul class="plain">
       <li>Identidad de marca desde cero. Trabajamos con la suya, o le decimos a quién contratar.</li>
@@ -398,7 +398,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textContenido = dark ? 'Claro' : 'Oscuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Oscuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -415,9 +415,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textContenido=open?'Cerrar':'Menú';
+      bg.textContent=open?'Cerrar':'Menú';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContenido='Menú'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menú'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

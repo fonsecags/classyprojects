@@ -332,14 +332,14 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>02</b><span>Escopo</span><span class="rule"></span></div>
     <h2>O que inclui.</h2>
     <p class="lead">Quatro trabalhos diferentes. A maioria dos clientes precisa de dois.</p>
-    <div class="group"><span class="gn">01</span><h3>Aquisição paga</h3><p>Capturar a demanda que já existe.</p><div class="tags"><span>Google Busca</span><span>Shopping</span><span>Performance Max</span><span>Demand Gen</span><span>YouTube</span><span>Display</span><span>Microsoft Ads</span><span>Meta</span><span>Reddit</span><span>LinkedIn</span><span>TikTok</span></div></div><div class="group"><span class="gn">02</span><h3>Varejo e dados de produto</h3><p>Onde a maioria das contas de ecommerce perde dinheiro em silêncio.</p><div class="tags"><span>Configuração do Merchant Center</span><span>Diagnóstico e reprovações</span><span>Construção de feed</span><span>Otimização de feed</span><span>Anúncios de inventário local</span><span>Promoções</span><span>Competitividade de preço</span></div></div><div class="group"><span class="gn">03</span><h3>Ouganic and local</h3><p>Visibilidade que continua funcionando depois que o investimento para.</p><div class="tags"><span>SEO técnico</span><span>Conteúdo</span><span>PR digital</span><span>Perfil da Empresa no Google</span><span>Posições locais</span><span>Geração de avaliações</span><span>Estruturas com várias unidades</span></div></div><div class="group"><span class="gn">04</span><h3>Mensuração</h3><p>Decisões de orçamento baseadas em evidência, não no último clique.</p><div class="tags"><span>GA4</span><span>Mensuração server side</span><span>Modo de consentimento</span><span>Importação de conversões offline</span><span>Lances por valor</span><span>Otimização de conversão</span><span>Testes de incrementalidade</span></div></div>
+    <div class="group"><span class="gn">01</span><h3>Aquisição paga</h3><p>Capturar a demanda que já existe.</p><div class="tags"><span>Busca do Google</span><span>Shopping</span><span>Performance Max</span><span>Demand Gen</span><span>YouTube</span><span>Display</span><span>Microsoft Ads</span><span>Meta</span><span>Reddit</span><span>LinkedIn</span><span>TikTok</span></div></div><div class="group"><span class="gn">02</span><h3>Varejo e dados de produto</h3><p>Onde a maioria das contas de ecommerce perde dinheiro em silêncio.</p><div class="tags"><span>Configuração do Merchant Center</span><span>Diagnóstico e reprovações</span><span>Construção de feed</span><span>Otimização de feed</span><span>Anúncios de inventário local</span><span>Promoções</span><span>Competitividade de preço</span></div></div><div class="group"><span class="gn">03</span><h3>Orgânico e local</h3><p>Visibilidade que continua funcionando depois que o investimento para.</p><div class="tags"><span>SEO técnico</span><span>Conteúdo</span><span>PR digital</span><span>Perfil da Empresa no Google</span><span>Posições locais</span><span>Geração de avaliações</span><span>Estruturas com várias unidades</span></div></div><div class="group"><span class="gn">04</span><h3>Mensuração</h3><p>Decisões de orçamento baseadas em evidência, não no último clique.</p><div class="tags"><span>GA4</span><span>Mensuração server side</span><span>Modo de consentimento</span><span>Importação de conversões offline</span><span>Lances por valor</span><span>Otimização de conversão</span><span>Testes de incrementalidade</span></div></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="ref"><b>03</b><span>Abordagem</span><span class="rule"></span></div>
-    <h2>Como trabalhamos on it.</h2>
+    <h2>Como trabalhamos nisso.</h2>
     <div class="split"><div><h3>Fundação antes do investimento</h3><p>Investir mais sobre uma fundação quebrada só perde dinheiro mais rápido.</p></div><div><h3>Uma conta, uma lógica</h3><p>Abra você mesmo e dá para ver para que serve cada campanha.</p></div><div><h3>Sempre um teste rodando</h3><p>Sempre tem algo em teste, e todo teste fica registrado.</p></div></div>
   </div>
 </section>
@@ -408,7 +408,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textConteúdo = dark ? 'Claro' : 'Escuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Escuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -425,9 +425,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textConteúdo=open?'Fechar':'Menu';
+      bg.textContent=open?'Fechar':'Menu';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textConteúdo='Menu'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menu'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

@@ -339,7 +339,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
 <section>
   <div class="wrap">
     <div class="ref"><b>03</b><span>Enfoque</span><span class="rule"></span></div>
-    <h2>Cómo trabajamos on it.</h2>
+    <h2>Cómo trabajamos en ello.</h2>
     <div class="split"><div><h3>Margen antes que volumen</h3><p>Más ingresos con peor margen no es crecimiento.</p></div><div><h3>Ruta al mercado antes que inversión</h3><p>Si la restricción es cómo vende, la publicidad no lo arregla.</p></div><div><h3>Ingresos firmados, no presentaciones</h3><p>La medida es un contrato. Una reunión cordial la consigue cualquiera.</p></div></div>
   </div>
 </section>
@@ -356,7 +356,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   <div class="wrap narrow">
     <div class="ref"><b>05</b><span>Preguntas</span><span class="rule"></span></div>
     <h2>Preguntas que nos hacen.</h2>
-    <div style="margin-top:1.8rem"><div class="faq"><h3>¿Esto es consultoría o ejecución?</h3><p>Ambas. Un plan que nadie ejecuta es un documento caro.</p></div><div class="faq"><h3>¿En qué se diferencia de la publicidad?</h3><p>Publicidad works on demand that already exists. This works on what you sell, at what price, to whom, and through what route.</p></div><div class="faq"><h3>¿Nos dirían alguna vez que invirtamos menos?</h3><p>Sí, y lo hemos hecho. Si la restricción es el precio, más presupuesto compra el mismo problema a mayor escala.</p></div><div class="faq"><h3>¿Cuánto tarda?</h3><p>El diagnóstico es cuestión de semanas. Actuar sobre lo que encuentra es cuestión de trimestres.</p></div></div>
+    <div style="margin-top:1.8rem"><div class="faq"><h3>¿Esto es consultoría o ejecución?</h3><p>Ambas. Un plan que nadie ejecuta es un documento caro.</p></div><div class="faq"><h3>¿En qué se diferencia de la publicidad?</h3><p>La publicidad trabaja sobre la demanda que ya existe. Esto trabaja sobre qué vende, a qué precio, a quién y por qué vía.</p></div><div class="faq"><h3>¿Nos dirían alguna vez que invirtamos menos?</h3><p>Sí, y lo hemos hecho. Si la restricción es el precio, más presupuesto compra el mismo problema a mayor escala.</p></div><div class="faq"><h3>¿Cuánto tarda?</h3><p>El diagnóstico es cuestión de semanas. Actuar sobre lo que encuentra es cuestión de trimestres.</p></div></div>
   </div>
 </section>
 
@@ -409,7 +409,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textContenido = dark ? 'Claro' : 'Oscuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Oscuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -426,9 +426,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textContenido=open?'Cerrar':'Menú';
+      bg.textContent=open?'Cerrar':'Menú';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContenido='Menú'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menú'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

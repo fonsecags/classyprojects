@@ -366,7 +366,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   <div class="wrap narrow">
     <div class="ref"><b>04</b><span>Prático</span><span class="rule"></span></div>
     <h2>Perguntas práticas.</h2>
-    <div style="margin-top:1.8rem"><div class="faq"><h3>Vocês assinam um NDA?</h3><p>Yes, before anything sensitive is shared. Enviar yours or ask and we will send a short one.</p></div><div class="faq"><h3>Vocês conseguem trabalhar junto com a nossa agência atual?</h3><p>Muitas vezes. Às vezes a resposta certa é que eles ficam com a mídia e nós arrumamos o que está embaixo.</p></div><div class="faq"><h3>Em que fuso vocês estão?</h3><p>Londres. Atendemos clientes na Espanha, Eslovênia, Áustria e Turquia, então o dia cobre o horário da Europa central e o do Reino Unido.</p></div><div class="faq"><h3>Existe um trabalho mínimo?</h3><p>Não há mínimo formal. Abaixo de certo tamanho nosso honorário pesa mais que o trabalho, e vamos dizer isso.</p></div><div class="faq"><h3>Vocês cobram a primeira conversa?</h3><p>Não. Meia hora, e no fim uma resposta honesta sobre se existe algo que valha a pena fazer.</p></div></div>
+    <div style="margin-top:1.8rem"><div class="faq"><h3>Vocês assinam um NDA?</h3><p>Sim, antes de compartilhar qualquer coisa sensível. Mande o seu ou peça que mandamos um curto.</p></div><div class="faq"><h3>Vocês conseguem trabalhar junto com a nossa agência atual?</h3><p>Muitas vezes. Às vezes a resposta certa é que eles ficam com a mídia e nós arrumamos o que está embaixo.</p></div><div class="faq"><h3>Em que fuso vocês estão?</h3><p>Londres. Atendemos clientes na Espanha, Eslovênia e Turquia, então o dia cobre o horário da Europa central e o do Reino Unido.</p></div><div class="faq"><h3>Existe um trabalho mínimo?</h3><p>Não há mínimo formal. Abaixo de certo tamanho nosso honorário pesa mais que o trabalho, e vamos dizer isso.</p></div><div class="faq"><h3>Vocês cobram a primeira conversa?</h3><p>Não. Meia hora, e no fim uma resposta honesta sobre se existe algo que valha a pena fazer.</p></div></div>
   </div>
 </section>
 
@@ -402,7 +402,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textConteúdo = dark ? 'Claro' : 'Escuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Escuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -419,9 +419,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textConteúdo=open?'Fechar':'Menu';
+      bg.textContent=open?'Fechar':'Menu';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textConteúdo='Menu'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menu'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

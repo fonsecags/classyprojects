@@ -332,14 +332,14 @@ a.post:hover .ill{border-color:var(--cobalt)}
     <div class="ref"><b>02</b><span>Alcance</span><span class="rule"></span></div>
     <h2>Qué incluye.</h2>
     <p class="lead">Cuatro trabajos distintos. La mayoría de los clientes necesita dos.</p>
-    <div class="group"><span class="gn">01</span><h3>Captación de pago</h3><p>Capturar la demanda que ya existe.</p><div class="tags"><span>Google Buscadores</span><span>Shopping</span><span>Performance Max</span><span>Demand Gen</span><span>YouTube</span><span>Display</span><span>Microsoft Ads</span><span>Meta</span><span>Reddit</span><span>LinkedIn</span><span>TikTok</span></div></div><div class="group"><span class="gn">02</span><h3>Retail y datos de producto</h3><p>Donde la mayoría de las cuentas de ecommerce pierde dinero en silencio.</p><div class="tags"><span>Configuración de Merchant Center</span><span>Diagnóstico y desaprobaciones</span><span>Construcción de feed</span><span>Optimización de feed</span><span>Anuncios de inventario local</span><span>Promociones</span><span>Competitividad de precio</span></div></div><div class="group"><span class="gn">03</span><h3>Oganic and local</h3><p>Visibilidad que sigue funcionando cuando la inversión para.</p><div class="tags"><span>SEO técnico</span><span>Contenido</span><span>PR digital</span><span>Perfil de Empresa de Google</span><span>Posiciones locales</span><span>Generación de reseñas</span><span>Estructuras multiubicación</span></div></div><div class="group"><span class="gn">04</span><h3>Medición</h3><p>Decisiones de presupuesto basadas en evidencia, no en el último clic.</p><div class="tags"><span>GA4</span><span>Medición del lado del servidor</span><span>Modo de consentimiento</span><span>Importación de conversiones offline</span><span>Pujas por valor</span><span>Optimización de conversión</span><span>Pruebas de incrementalidad</span></div></div>
+    <div class="group"><span class="gn">01</span><h3>Captación de pago</h3><p>Capturar la demanda que ya existe.</p><div class="tags"><span>Búsqueda de Google</span><span>Shopping</span><span>Performance Max</span><span>Demand Gen</span><span>YouTube</span><span>Display</span><span>Microsoft Ads</span><span>Meta</span><span>Reddit</span><span>LinkedIn</span><span>TikTok</span></div></div><div class="group"><span class="gn">02</span><h3>Retail y datos de producto</h3><p>Donde la mayoría de las cuentas de ecommerce pierde dinero en silencio.</p><div class="tags"><span>Configuración de Merchant Center</span><span>Diagnóstico y desaprobaciones</span><span>Construcción de feed</span><span>Optimización de feed</span><span>Anuncios de inventario local</span><span>Promociones</span><span>Competitividad de precio</span></div></div><div class="group"><span class="gn">03</span><h3>Orgánico y local</h3><p>Visibilidad que sigue funcionando cuando la inversión para.</p><div class="tags"><span>SEO técnico</span><span>Contenido</span><span>PR digital</span><span>Perfil de Empresa de Google</span><span>Posiciones locales</span><span>Generación de reseñas</span><span>Estructuras multiubicación</span></div></div><div class="group"><span class="gn">04</span><h3>Medición</h3><p>Decisiones de presupuesto basadas en evidencia, no en el último clic.</p><div class="tags"><span>GA4</span><span>Medición del lado del servidor</span><span>Modo de consentimiento</span><span>Importación de conversiones offline</span><span>Pujas por valor</span><span>Optimización de conversión</span><span>Pruebas de incrementalidad</span></div></div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="ref"><b>03</b><span>Enfoque</span><span class="rule"></span></div>
-    <h2>Cómo trabajamos on it.</h2>
+    <h2>Cómo trabajamos en ello.</h2>
     <div class="split"><div><h3>Cimientos antes que inversión</h3><p>Invertir más sobre unos cimientos rotos solo pierde dinero más rápido.</p></div><div><h3>Una cuenta, una lógica</h3><p>Ábrala usted mismo y verá para qué sirve cada campaña.</p></div><div><h3>Siempre hay una prueba en marcha</h3><p>Siempre hay algo en prueba, y cada prueba queda por escrito.</p></div></div>
   </div>
 </section>
@@ -408,7 +408,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textContenido = dark ? 'Claro' : 'Oscuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Oscuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -425,9 +425,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textContenido=open?'Cerrar':'Menú';
+      bg.textContent=open?'Cerrar':'Menú';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContenido='Menú'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menú'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');

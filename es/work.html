@@ -318,7 +318,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   </div>
 </header>
 
-<section><div class="wrap"><div class="ref"><b>01</b><span>Clientes</span><span class="rule"></span></div><h2>Trabajos seleccionados.</h2><div class="works"><a class="wrow rv" href="../work-automotive.html"><span class="n">01</span><div><h3>Renault <s>/</s> Dacia <s>/</s> Nissan <s>/</s> Subaru</h3><p>Medios pagados y generación de contactos para el grupo concesionario de las cuatro marcas.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-memorial.html"><span class="n">02</span><div><h3>Memorial Hospitals Group <s>/</s> Rememore</h3><p>Captación de pacientes en trece hospitales y una marca de turismo de salud.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-collectibles.html"><span class="n">03</span><div><h3>Back to the Future <s>/</s> Ghostbusters <s>/</s> James Bond <s>/</s> Batman <s>/</s> Star Trek</h3><p>Captación de suscriptores y feeds de producto para colecciones con licencia.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-octopus.html"><span class="n">04</span><div><h3>Octopus Menu</h3><p>Una plataforma de carta y pedidos por QR, construida y lanzada al mercado.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-clinics.html"><span class="n">05</span><div><h3>Gineko Cokan <s>/</s> Infraslim</h3><p>Web, búsqueda local y medios pagados para una clínica y un grupo de bienestar.</p></div><span class="ar">&rarr;</span></a></div></div></section>
+<section><div class="wrap"><div class="ref"><b>01</b><span>Clientes</span><span class="rule"></span></div><h2>Trabajos seleccionados.</h2><div class="works"><a class="wrow rv" href="../work-automotive.html"><span class="n">01</span><div><h3>Renault <s>/</s> Dacia <s>/</s> Nissan <s>/</s> Subaru</h3><p>Medios pagados y generación de contactos para el grupo concesionario de las cuatro marcas.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-memorial.html"><span class="n">02</span><div><h3>Memorial Hospitals Group <s>/</s> Rememore</h3><p>Captación de pacientes en trece hospitales y una marca de turismo de salud.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-collectibles.html"><span class="n">03</span><div><h3>Back to the Future <s>/</s> Ghostbusters <s>/</s> James Bond <s>/</s> Batman <s>/</s> Star Trek</h3><p>Captación de suscriptores y feeds de producto para colecciones con licencia.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-octopus.html"><span class="n">04</span><div><h3>Octopus Menu</h3><p>Una plataforma de carta y pedidos por QR, construida y lanzada al mercado.</p></div><span class="ar">&rarr;</span></a><a class="wrow rv" href="../work-clinics.html"><span class="n">05</span><div><h3>Gineko Cokan</h3><p>Web, búsqueda local y medios pagados para una clínica privada.</p></div><span class="ar">&rarr;</span></a></div></div></section>
 
 <section>
   <div class="wrap">
@@ -328,7 +328,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
       <div><h3>Modelos de retorno largo</h3><p>Donde el valor del primer pedido no dice casi nada, y optimizar hacia él compra los clientes equivocados.</p></div>
       <div><h3>Catálogos grandes y desordenados</h3><p>El dato de retail es una disciplina, no una exportación.</p></div>
       <div><h3>Sectores regulados</h3><p>Donde una afirmación descuidada cuesta la cuenta, no la campaña.</p></div>
-      <div><h3>Multiterritorio, multiidioma</h3><p>Cinco países hasta ahora. Territorio e idioma son variables distintas.</p></div>
+      <div><h3>Multiterritorio, multiidioma</h3><p>Cuatro países hasta ahora. Territorio e idioma son variables distintas.</p></div>
       <div><h3>Local y multiubicación</h3><p>Donde el área de influencia es el techo y la ficha pesa más que la cuenta de anuncios.</p></div>
       <div><h3>Producto, no solo promoción</h3><p>Hemos construido y puesto precio a un producto propio, así que sabemos lo que cuesta sacar uno.</p></div>
     </div>
@@ -338,10 +338,10 @@ a.post:hover .ill{border-color:var(--cobalt)}
 <section>
   <div class="wrap narrow">
     <div class="ref"><b>03</b><span>Encaje</span><span class="rule"></span></div>
-    <h2>Trabajos we turn down.</h2>
+    <h2>Trabajos que rechazamos.</h2>
     <p class="lead">Ser claros con esto le ahorra una reunión a todo el mundo.</p>
     <ul class="plain">
-      <li>Trabajos where the product or the pricing is the problem and nobody wants to hear it</li>
+      <li>Trabajos donde el problema es el producto o el precio y nadie quiere oírlo</li>
       <li>Marca blanca para otras agencias</li>
       <li>Encargos donde después nadie de dentro se hará responsable</li>
       <li>Sectores en los que no podríamos ser útiles en un mes</li>
@@ -381,7 +381,7 @@ a.post:hover .ill{border-color:var(--cobalt)}
   function paint(){
     var dark = root.getAttribute('data-theme')==='dark';
     if(btn){ btn.setAttribute('aria-pressed', dark?'true':'false'); }
-    if(lab){ lab.textContenido = dark ? 'Claro' : 'Oscuro'; }
+    if(lab){ lab.textContent = dark ? 'Claro' : 'Oscuro'; }
   }
   if(btn){
     btn.addEventListener('click',function(){
@@ -398,9 +398,9 @@ a.post:hover .ill{border-color:var(--cobalt)}
     bg.addEventListener('click',function(){
       var open=nl.classList.toggle('open');
       bg.setAttribute('aria-expanded',open?'true':'false');
-      bg.textContenido=open?'Cerrar':'Menú';
+      bg.textContent=open?'Cerrar':'Menú';
     });
-    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContenido='Menú'; } });
+    nl.addEventListener('click',function(e){ if(e.target.tagName==='A'){ nl.classList.remove('open'); bg.setAttribute('aria-expanded','false'); bg.textContent='Menú'; } });
   }
 
   var rvs=document.querySelectorAll('.rv');
