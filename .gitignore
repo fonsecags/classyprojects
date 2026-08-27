@@ -13,3 +13,6 @@ Icon?
 # never commit secrets
 .env
 .env.*
+
+# local test harnesses
+_*.html

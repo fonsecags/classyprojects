@@ -255,12 +255,35 @@ a.post:hover .ill{border-color:var(--cobalt)}
 .readnext a:hover{background:var(--panel)}
 .readnext em{font-style:italic;font-size:.84rem;color:var(--dim)}
 .readnext b{font-family:var(--display);font-size:.98rem;font-weight:600;line-height:1.3}
+
+/* mobile navigation: the bar carries the brand, language and menu only */
+.nav-links a.mob{display:none}
+@media (max-width:920px){
+  .brand{white-space:nowrap;flex:none}
+  .nav-in>span .btn{display:none}
+  .nav-links a.mob{display:block}
+}
+@media (max-width:560px){
+  .brand{font-size:.86rem;gap:.45rem}
+  .tog span{display:none}
+  .tog{padding:.42rem .52rem}
+  .nav-in>span{gap:.4rem}
+}
+@media (max-width:400px){
+  .wrap{padding:0 .85rem}
+  .nav-in{gap:.4rem}
+  .brand{font-size:.8rem;gap:.35rem}
+  .brand svg{width:20px;height:15px}
+  .lang a{padding:.4rem .28rem;font-size:.68rem}
+  .burger{padding:.4rem .45rem;font-size:.76rem}
+  .tog{padding:.4rem .42rem}
+}
 </style>
 
 <nav>
   <div class="wrap nav-in">
     <a class="brand" href="index.html"><svg width="24" height="18" viewBox="0 0 48 36" role="img" aria-label="Classy Projects"><rect x="0" y="0" width="36" height="6" class="ma"></rect><rect x="8" y="10" width="26" height="6" fill="currentColor"></rect><rect x="16" y="20" width="28" height="6" fill="currentColor"></rect><rect x="24" y="30" width="24" height="6" fill="currentColor"></rect></svg> Classy Projects</a>
-    <div class="nav-links" id="navlinks"><a href="blog.html" aria-current="page">Blog</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a></div>
+    <div class="nav-links" id="navlinks"><a href="blog.html" aria-current="page">Blog</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html" class="mob">Contact</a></div>
     <span style="display:flex;gap:.55rem;align-items:center">
       <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="navlinks">Menu</button>
       <button class="tog" type="button" id="theme" aria-pressed="false"><i></i><span id="themelab">Dark</span></button>
@@ -312,7 +335,6 @@ a.post:hover .ill{border-color:var(--cobalt)}
   </div>
 </footer>
 
-<script src="assistant-demo.js" defer></script>
 <script>
 (function(){
   var root=document.documentElement, btn=document.getElementById('theme'), lab=document.getElementById('themelab');
